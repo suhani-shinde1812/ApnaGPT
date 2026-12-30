@@ -19,12 +19,15 @@ class Settings(BaseSettings):
     APP_VERSION: str = "1.0.0"
     DEBUG: bool = True
 
-    # Database configuration
+    # Production database connection (Neon)
+    DATABASE_URL: str | None = None
+
+    # Local PostgreSQL configuration
     DB_HOST: str = "localhost"
     DB_PORT: int = 5432
     DB_NAME: str = "apnagpt_db"
     DB_USER: str = "postgres"
-    DB_PASSWORD: str
+    DB_PASSWORD: str | None = None
 
     # JWT authentication configuration
     SECRET_KEY: str
