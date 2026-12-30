@@ -26,3 +26,8 @@ frontend/.env.*
 # OS
 .DS_Store
 Thumbs.db
+
+# Local test scripts containing test credentials
+backend/test_login_check.py
+
+uploads/

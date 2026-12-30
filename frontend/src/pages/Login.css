@@ -1,0 +1,169 @@
+
+.login-page {
+  min-height: 100vh;
+  background: #0b0b0f;
+  color: #f5f5f5;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 24px;
+}
+
+.login-container {
+  width: 100%;
+  max-width: 430px;
+}
+
+.login-brand {
+  text-align: center;
+  margin-bottom: 32px;
+}
+
+.login-logo {
+  width: 52px;
+  height: 52px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin: 0 auto 12px;
+  background: #7655e8;
+  border-radius: 16px;
+  color: white;
+}
+
+.login-brand h1 {
+  font-size: 27px;
+  margin: 0;
+}
+
+.login-brand p {
+  color: #9999a5;
+  margin-top: 8px;
+  font-size: 13px;
+}
+
+.login-card {
+  background: #15151c;
+  border: 1px solid #292933;
+  border-radius: 18px;
+  padding: 32px;
+}
+
+.login-heading {
+  margin-bottom: 28px;
+}
+
+.login-heading h2 {
+  font-size: 24px;
+  margin: 0 0 8px;
+}
+
+.login-heading p {
+  color: #9999a5;
+  font-size: 14px;
+  margin: 0;
+}
+
+.login-card form {
+  display: flex;
+  flex-direction: column;
+}
+
+.login-card label {
+  font-size: 13px;
+  margin-bottom: 9px;
+  color: #ddddE5;
+}
+
+.login-input-wrapper {
+  display: flex;
+  align-items: center;
+  gap: 11px;
+  background: #20202a;
+  border: 1px solid #343440;
+  border-radius: 9px;
+  padding: 0 13px;
+  height: 48px;
+  margin-bottom: 22px;
+  color: #9292a0;
+}
+
+.login-input-wrapper:focus-within {
+  border-color: #8062ed;
+}
+
+.login-input-wrapper input {
+  flex: 1;
+  min-width: 0;
+  background: transparent;
+  border: none;
+  outline: none;
+  color: white;
+  font-size: 14px;
+}
+
+.login-input-wrapper input::placeholder {
+  color: #777783;
+}
+
+.password-toggle {
+  background: transparent;
+  border: none;
+  color: #9999a5;
+  cursor: pointer;
+  display: flex;
+}
+
+.login-submit {
+  width: 100%;
+  height: 48px;
+  background: #7655e8;
+  border: none;
+  border-radius: 9px;
+  color: white;
+  font-size: 15px;
+  font-weight: 600;
+  cursor: pointer;
+  margin-top: 5px;
+}
+
+.login-submit:hover {
+  background: #886cf2;
+}
+
+.login-register {
+  text-align: center;
+  font-size: 13px;
+  color: #9999a5;
+  margin-top: 25px;
+}
+
+.login-register a {
+  color: #a18afa;
+  text-decoration: none;
+  font-weight: 600;
+}
+
+.login-footer {
+  text-align: center;
+  color: #70707c;
+  font-size: 12px;
+  margin-top: 25px;
+}
+
+.login-error {
+  color: #ff7373;
+  font-size: 13px;
+  margin: 0 0 14px;
+}
+
+.login-success {
+  color: #4ade80;
+  font-size: 13px;
+  margin: 0 0 14px;
+}
+
+.login-submit:disabled {
+  opacity: 0.7;
+  cursor: not-allowed;
+}

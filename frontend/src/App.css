@@ -387,3 +387,140 @@
     padding: 20px 15px;
   }
 }
+
+.logout-button {
+  color: #f08080;
+  transition: background-color 0.2s ease;
+}
+
+.logout-button:hover {
+  background-color: rgba(240, 128, 128, 0.1);
+  color: #ff6b6b;
+}
+
+
+/* AI Markdown message formatting */
+
+.markdown-content {
+  line-height: 1.7;
+  overflow-wrap: anywhere;
+}
+
+.markdown-content p {
+  margin: 0 0 14px;
+}
+
+.markdown-content p:last-child {
+  margin-bottom: 0;
+}
+
+.markdown-content h1,
+.markdown-content h2,
+.markdown-content h3 {
+  margin: 18px 0 10px;
+  font-weight: 700;
+}
+
+.markdown-content ul,
+.markdown-content ol {
+  padding-left: 24px;
+  margin: 10px 0;
+}
+
+.markdown-content li {
+  margin-bottom: 6px;
+}
+
+.markdown-content code {
+  background: rgba(255, 255, 255, 0.12);
+  padding: 3px 6px;
+  border-radius: 5px;
+  font-family: Consolas, monospace;
+  font-size: 0.9em;
+}
+
+.markdown-content pre {
+  background: #151521;
+  padding: 14px;
+  border-radius: 9px;
+  overflow-x: auto;
+  margin: 12px 0;
+}
+
+.markdown-content pre code {
+  background: transparent;
+  padding: 0;
+  white-space: pre;
+}
+
+.markdown-content blockquote {
+  border-left: 3px solid #8b70f5;
+  padding-left: 12px;
+  margin: 12px 0;
+  opacity: 0.85;
+}
+
+.markdown-content a {
+  color: #b8a6ff;
+  text-decoration: underline;
+}
+
+.markdown-content table {
+  border-collapse: collapse;
+  width: 100%;
+  margin: 12px 0;
+}
+
+.markdown-content th,
+.markdown-content td {
+  border: 1px solid rgba(255, 255, 255, 0.25);
+  padding: 8px;
+  text-align: left;
+}
+
+
+/* Conversation delete button */
+
+.conversation-item-wrapper {
+  display: flex;
+  align-items: center;
+  gap: 4px;
+  width: 100%;
+  margin-bottom: 4px;
+}
+
+.conversation-item-wrapper .conversation-item {
+  flex: 1;
+  min-width: 0;
+  margin-bottom: 0;
+}
+
+.delete-conversation-button {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+  padding: 8px;
+  border: none;
+  border-radius: 7px;
+  background: transparent;
+  color: #999;
+  cursor: pointer;
+  opacity: 0;
+  transition: all 0.2s ease;
+}
+
+.conversation-item-wrapper:hover .delete-conversation-button {
+  opacity: 1;
+}
+
+.delete-conversation-button:hover {
+  background: rgba(240, 80, 80, 0.12);
+  color: #ff6b6b;
+}
+
+@media (hover: none) {
+  .delete-conversation-button {
+    opacity: 1;
+  }
+}

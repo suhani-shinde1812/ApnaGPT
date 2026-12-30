@@ -1,4 +1,4 @@
-
+from app.api.uploads import router as uploads_router
 from fastapi import FastAPI
 from fastapi.middleware.cors import CORSMiddleware
 
@@ -17,6 +17,7 @@ app = FastAPI(
     version=settings.APP_VERSION,
     debug=settings.DEBUG
 )
+app.include_router(uploads_router)
 
 
 # CORS CONFIGURATION
